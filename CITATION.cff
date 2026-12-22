@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software, the MOOSE framework and the applicable model references."
+title: "MOOSE Snow Crystal Growth"
+type: software
+authors:
+  - family-names: Barrios
+    given-names: Jorge
+keywords:
+  - phase field
+  - anisotropy
+  - crystal growth
+  - MOOSE
